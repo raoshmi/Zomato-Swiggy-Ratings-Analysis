@@ -2,7 +2,7 @@
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Live_ML_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](#-live-interactive-dashboards)
-[![HTML5 Dashboard](https://img.shields.io/badge/Web_Dashboard-Glassmorphism-E23744?style=for-the-badge&logo=html5&logoColor=white)](#-live-interactive-dashboards)
+[![HTML5 Dashboard](https://img.shields.io/badge/Web_Dashboard-Live_Netlify-E23744?style=for-the-badge&logo=html5&logoColor=white)](https://clinquant-florentine-b14176.netlify.app)
 [![Pandas](https://img.shields.io/badge/Pandas-2.0+-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
 [![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#power-bi-dashboard-blueprint)
 [![Tableau](https://img.shields.io/badge/Tableau-LOD_Analytics-E97627?style=for-the-badge&logo=tableau&logoColor=white)](#tableau-dashboard-blueprint)
@@ -12,8 +12,8 @@
 
 ## ⚡ Live Interactive Dashboards
 
-1. **Interactive Glassmorphism Web App**: Double-click [dashboard/index.html](file:///c:/Users/User/OneDrive/Desktop/data%20y700/project/zamoto/dashboard/index.html) in any browser to launch the zero-dependency Executive Portal, featuring Chart.js visual drivers and a **Real-Time $5M ROI & GOV Simulator Slider**.
-2. **Streamlit ML Rating Predictor**: Run `streamlit run app.py` to launch the interactive ML playground where hiring managers can test custom restaurant configurations and get real-time ML rating predictions.
+1. **🌐 Live Netlify Web App**: **[clinquant-florentine-b14176.netlify.app](https://clinquant-florentine-b14176.netlify.app)** — Interactive Executive Portal featuring Chart.js visual drivers, restaurant scorecard search, and a **Real-Time $5M ROI & GOV Simulator Slider**.
+2. **🤖 Live Streamlit ML App**: Launchable via `streamlit run app.py` or deployed on Streamlit Cloud with real-time ML rating predictions & market gap heatmaps.
 
 ---
 
