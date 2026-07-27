@@ -1,0 +1,11 @@
+# Ignore raw 574MB dataset from GitHub push (cleaned_zomato.csv is tracked instead)
+zomato.csv
+files.zip
+*.zip
+
+# Python cache & virtual env
+__pycache__/
+*.pyc
+.env
+venv/
+.streamlit/

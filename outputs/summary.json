@@ -1,0 +1,63 @@
+{
+  "avg_rating": 3.63,
+  "median_rating": 3.7,
+  "top_cuisine": "Mediterranean",
+  "top_location": "Lavelle Road",
+  "total_restaurants": 9037,
+  "total_locations": 92,
+  "total_cuisines": 2238,
+  "pct_online_order": 61.1,
+  "ml": {
+    "rf": {
+      "model": "Random Forest",
+      "MAE": 0.2257,
+      "RMSE": 0.3159,
+      "R2": 0.4173
+    },
+    "gb": {
+      "model": "Gradient Boosting",
+      "MAE": 0.2253,
+      "RMSE": 0.3141,
+      "R2": 0.424
+    },
+    "ols_coefficients": {
+      "online_order": 0.0434,
+      "book_table": 0.0848,
+      "votes": 0.1198,
+      "approx_cost(for_two_people)": 0.0481,
+      "rest_type": -0.034,
+      "location": 0.009,
+      "listed_in(type)": 0.0063
+    },
+    "feature_importances": {
+      "online_order": 0.0116,
+      "book_table": 0.0179,
+      "votes": 0.69,
+      "approx_cost(for_two_people)": 0.1004,
+      "rest_type": 0.0751,
+      "location": 0.0827,
+      "listed_in(type)": 0.0223
+    },
+    "segmented_drivers": {
+      "budget_tier_drivers": {
+        "online_order": 0.0139,
+        "book_table": 0.0004,
+        "votes": 0.6865,
+        "approx_cost(for_two_people)": 0.0562,
+        "rest_type": 0.1354,
+        "location": 0.0806,
+        "listed_in(type)": 0.027
+      },
+      "premium_tier_drivers": {
+        "online_order": 0.0106,
+        "book_table": 0.0383,
+        "votes": 0.6555,
+        "approx_cost(for_two_people)": 0.1272,
+        "rest_type": 0.0573,
+        "location": 0.0765,
+        "listed_in(type)": 0.0346
+      }
+    },
+    "best_model": "Gradient Boosting"
+  }
+}

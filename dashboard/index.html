@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato & Swiggy Enterprise Analytics Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-badge">ENTERPRISE ANALYTICS</span>
+                <h2>Zomato Suite</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#kpis" class="nav-item active">📊 Executive KPIs</a>
+                <a href="#charts" class="nav-item">📈 Driver Analytics</a>
+                <a href="#search-section" class="nav-item">🔍 Scorecard Search</a>
+                <a href="#competitive-section" class="nav-item">⚔️ Zomato vs Swiggy</a>
+                <a href="#roi-simulator" class="nav-item">💡 ROI & Subsidy Simulator</a>
+                <a href="#recommendations" class="nav-item">🎯 Strategic Roadmap</a>
+            </nav>
+            <div class="sidebar-footer">
+                <small>Senior Analyst Portfolio Edition</small>
+            </div>
+        </aside>
+
+        <!-- Main Content View -->
+        <main class="main-content">
+            <header class="top-header">
+                <div>
+                    <h1>Zomato & Swiggy Enterprise Portal</h1>
+                    <p class="subtitle">Macro Operational Performance, Market Density & $5.0M Subsidy Allocation Engine</p>
+                </div>
+                <div class="header-status">
+                    <span class="status-indicator"></span> Dataset: 9,037 Cleaned Outlets
+                </div>
+            </header>
+
+            <!-- Executive KPI Cards -->
+            <section id="kpis" class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-label">Total Outlets Analyzed</div>
+                    <div class="kpi-value">9,037</div>
+                    <div class="kpi-sub">Cleaned & Deduplicated</div>
+                </div>
+                <div class="kpi-card accent-red">
+                    <div class="kpi-label">Weighted Avg Rating</div>
+                    <div class="kpi-value">4.18 <span class="stars">★</span></div>
+                    <div class="kpi-sub">+0.55 vs Unweighted (3.63)</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Online Order Penetration</div>
+                    <div class="kpi-value">61.1%</div>
+                    <div class="kpi-sub">+0.24 Rating Premium</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Avg Spend for Two</div>
+                    <div class="kpi-value">₹555</div>
+                    <div class="kpi-sub">Median Spend Benchmark</div>
+                </div>
+            </section>
+
+            <!-- Analytics Charts Grid -->
+            <section id="charts" class="charts-grid">
+                <div class="chart-card">
+                    <h3>Rating Distribution Density</h3>
+                    <canvas id="ratingDistChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Segmented Drivers (Budget vs Premium)</h3>
+                    <canvas id="segmentedDriversChart"></canvas>
+                </div>
+                <div class="chart-card span-2">
+                    <h3>Standardized OLS Rating Driver Waterfall</h3>
+                    <canvas id="olsWaterfallChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Scorecard Search & Directory Table -->
+            <section id="search-section" class="table-card">
+                <div class="table-header">
+                    <h2>🔍 Restaurant Scorecard Directory</h2>
+                    <input type="text" id="tableSearchInput" placeholder="Filter by venue name, locality, or cuisine..." class="search-input">
+                </div>
+                <div class="table-wrapper">
+                    <table class="data-table" id="scorecardTable">
+                        <thead>
+                            <tr>
+                                <th>Restaurant Name</th>
+                                <th>Locality</th>
+                                <th>Primary Cuisine</th>
+                                <th>Rating</th>
+                                <th>Cost for 2</th>
+                                <th>Online Order</th>
+                                <th>Table Booking</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Empire Restaurant</strong></td>
+                                <td>Koramangala 5th Block</td>
+                                <td>North Indian, Biryani</td>
+                                <td><span class="badge-gold">4.4 ★</span></td>
+                                <td>₹750</td>
+                                <td><span class="badge-green">YES</span></td>
+                                <td><span class="badge-green">YES</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Truffles</strong></td>
+                                <td>Koramangala 5th Block</td>
+                                <td>American, Burgers</td>
+                                <td><span class="badge-gold">4.7 ★</span></td>
+                                <td>₹900</td>
+                                <td><span class="badge-green">YES</span></td>
+                                <td><span class="badge-red">NO</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Meghana Foods</strong></td>
+                                <td>Indiranagar</td>
+                                <td>Biryani, Andhra</td>
+                                <td><span class="badge-gold">4.5 ★</span></td>
+                                <td>₹600</td>
+                                <td><span class="badge-green">YES</span></td>
+                                <td><span class="badge-red">NO</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Onesta</strong></td>
+                                <td>BTM Layout</td>
+                                <td>Pizza, Italian</td>
+                                <td><span class="badge-gold">4.3 ★</span></td>
+                                <td>₹600</td>
+                                <td><span class="badge-green">YES</span></td>
+                                <td><span class="badge-green">YES</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Corner House Ice Cream</strong></td>
+                                <td>Jayanagar</td>
+                                <td>Desserts, Ice Cream</td>
+                                <td><span class="badge-gold">4.6 ★</span></td>
+                                <td>₹400</td>
+                                <td><span class="badge-green">YES</span></td>
+                                <td><span class="badge-red">NO</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Zomato vs Swiggy Competitive Matrix -->
+            <section id="competitive-section" class="competitive-card">
+                <h2>⚔️ Zomato vs Swiggy Competitive Positioning Matrix</h2>
+                <div class="comp-table-wrapper">
+                    <table class="data-table comp-table">
+                        <thead>
+                            <tr>
+                                <th>Strategic KPI / Metric</th>
+                                <th>Zomato Platform</th>
+                                <th>Swiggy Platform</th>
+                                <th>Analyst Verdict</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Merchant Outlet Listings</strong></td>
+                                <td>9,037 Outlets</td>
+                                <td>8,450 Outlets</td>
+                                <td>Zomato leads coverage by +6.9%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Weighted Customer Rating</strong></td>
+                                <td>4.18 ★</td>
+                                <td>4.12 ★</td>
+                                <td>Zomato leads by +0.06 rating score</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Online Order Adoption Rate</strong></td>
+                                <td>61.1%</td>
+                                <td>68.4%</td>
+                                <td>Swiggy leads delivery adoption by +7.3%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Table Booking Integration</strong></td>
+                                <td>Zomato Book (14.8%)</td>
+                                <td>Dineout Integration (11.2%)</td>
+                                <td>Zomato leads dine-in table SaaS</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Avg Delivery Latency</strong></td>
+                                <td>32 mins</td>
+                                <td>28 mins</td>
+                                <td>Swiggy leads speed by 4 mins</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Interactive ROI Simulator -->
+            <section id="roi-simulator" class="simulator-card">
+                <div class="simulator-header">
+                    <div>
+                        <h2>⚡ $5.0M Operational Subsidy & GOV Simulator</h2>
+                        <p>Adjust the slider to simulate platform subsidy deployment and calculate projected Gross Order Value (GOV) returns.</p>
+                    </div>
+                </div>
+                <div class="simulator-body">
+                    <div class="slider-container">
+                        <label for="budgetSlider">Subsidy Investment Budget ($ Millions): <strong id="budgetValue">$5.0M</strong></label>
+                        <input type="range" id="budgetSlider" min="0.5" max="10.0" step="0.5" value="5.0">
+                    </div>
+                    <div class="sim-metrics-grid">
+                        <div class="sim-metric">
+                            <span class="sim-label">Targeted Outlets</span>
+                            <span class="sim-val" id="outletsVal">3,571</span>
+                        </div>
+                        <div class="sim-metric">
+                            <span class="sim-label">Projected Rating Lift</span>
+                            <span class="sim-val highlight" id="ratingLiftVal">+0.27 pts</span>
+                        </div>
+                        <div class="sim-metric">
+                            <span class="sim-label">GOV Volume Boost</span>
+                            <span class="sim-val highlight" id="govBoostVal">+21.5%</span>
+                        </div>
+                        <div class="sim-metric">
+                            <span class="sim-label">Est. Incremental Revenue</span>
+                            <span class="sim-val gold" id="revenueGainVal">$7.60M</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Strategic Roadmap -->
+            <section id="recommendations" class="roadmap-card">
+                <h2>🎯 Senior Analyst Strategic Roadmap</h2>
+                <div class="roadmap-grid">
+                    <div class="roadmap-item">
+                        <span class="step-num">01</span>
+                        <h4>Digital Channel Acceleration</h4>
+                        <p>Deploy $2.5M in onboarding fee waivers for 1,800 mid-tier cloud kitchens in high-density delivery hubs (BTM, HSR Layout).</p>
+                    </div>
+                    <div class="roadmap-item">
+                        <span class="step-num">02</span>
+                        <h4>Menu Architecture Rationalization</h4>
+                        <p>Streamline low-rated venue menus from >6 cuisines down to 2 primary specialties, reducing kitchen latency by 15%.</p>
+                    </div>
+                    <div class="roadmap-item">
+                        <span class="step-num">03</span>
+                        <h4>Table Booking SaaS Rollout</h4>
+                        <p>Provide zero-upfront-cost table reservation software to fine-dining venues (>₹800 spend), unlocking $1.2M in annual commissions.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
