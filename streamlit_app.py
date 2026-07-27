@@ -94,10 +94,16 @@ st.markdown("""
 def load_dataset():
     path = "outputs/cleaned_zomato.csv"
     if not os.path.exists(path):
-        path = "cleaned_zomato.csv"
+        if os.path.exists("cleaned_zomato.csv"):
+            path = "cleaned_zomato.csv"
+        elif os.path.exists("outputs/cleaned_zomato.csv"):
+            path = "outputs/cleaned_zomato.csv"
     df = pd.read_csv(path)
-    if "primary_cuisine" not in df.columns and "cuisines" in df.columns:
-        df["primary_cuisine"] = df["cuisines"].astype(str).apply(lambda x: x.split(",")[0].strip())
+    if "primary_cuisine" not in df.columns:
+        if "cuisines" in df.columns:
+            df["primary_cuisine"] = df["cuisines"].fillna("Unknown").astype(str).str.split(",").str[0].str.strip()
+        else:
+            df["primary_cuisine"] = "Unknown"
     return df
 
 @st.cache_resource
